@@ -18,3 +18,6 @@ To start the bot, run:
   - Timezones: Gets timezones from pytz and prints them to channel
   - Insults: Insults users
 
+
+[Link To Pipenv](https://pipenv.readthedocs.io/en/latest/)
+
