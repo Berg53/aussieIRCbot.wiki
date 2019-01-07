@@ -20,4 +20,5 @@ To start the bot, run:
 
 
 [Link To Pipenv](https://pipenv.readthedocs.io/en/latest/)
+[News feed commands](https://github.com/Berg53/aussieIRCbot/wiki/News-feed-Explaned)
 
