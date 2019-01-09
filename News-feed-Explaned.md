@@ -10,6 +10,8 @@ They will be displayed accordingly 0 to 10.
     "3": "https://abcnews.go.com/abcnews/topstories",
     }
 ***
-
+# I have added more feeds.
+Commands|bot notice| news items| news feeds
+The New command range is |!n |0/10 |1/5 
 command example !n 5 1
  
