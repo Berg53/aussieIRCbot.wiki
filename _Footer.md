@@ -1,0 +1,1 @@
+Join Us in IRC freednode [IRC channel address](irc://freenode/%23%23aussies) ##aussies
